@@ -1,5 +1,7 @@
 # 🧬 Multi-Omics Dataset AI Finder
 
+![Multi-Omics Dataset AI Finder cover](https://raw.githubusercontent.com/AbdelmoujoudFaris/Multi-Omics-Dataset-AI-Finder/main/cover.png)
+
 A Streamlit app that uses the real Anthropic API — with the server-side
 `web_search` tool switched on — to search GEO, ArrayExpress, PRIDE,
 MetaboLights and TCGA/cBioPortal for real, verifiable public datasets
